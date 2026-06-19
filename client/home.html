@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <div>
+            <h3>Project Dashboard</h3>
+            <span id="navUser">User</span>
+        </div>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <main class="home-page">
+        <section class="home-container">
+            <section class="top-panel">
+                <div>
+                    <h1 id="welcomeText">Welcome</h1>
+                </div>
+            </section>
+
+            <section class="workflow-section">
+                <h2>Work Flow</h2>
+                <div class="workflow-steps">
+                    <div class="workflow-step">
+                        <p>Register your account</p>
+                    </div>
+                    <div class="workflow-step">
+                        <p>Login with your credentials</p>
+                    </div>
+                    <div class="workflow-step">
+                        <p>Open the dashboard</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="completed-section">
+                <h2>Completed Tasks</h2>
+                <ul class="task-list">
+                    <li>Login page created</li>
+                    <li>Register page created</li>
+                    <li>Backend API connected</li>
+                    <li>Home page added</li>
+                </ul>
+            </section>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

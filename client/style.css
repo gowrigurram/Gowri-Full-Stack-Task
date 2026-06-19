@@ -1,0 +1,197 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f6ff;
+  margin: 0;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 380px;
+  background: white;
+  padding: 28px 24px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  margin: 20px;
+}
+
+.container h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.navbar {
+  background: #007bff;
+  color: white;
+  padding: 0 20px;
+  height: 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.navbar > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.navbar h3 {
+  margin: 0;
+  line-height: 1.2;
+}
+
+.navbar span {
+  font-size: 14px;
+  opacity: 0.9;
+  line-height: 1.2;
+}
+
+.navbar button {
+  width: auto;
+  padding: 10px 14px;
+  margin: 0;
+  align-self: center;
+}
+
+.home-page {
+  padding: 90px 20px 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.home-container {
+  width: 100%;
+  max-width: 1100px;
+}
+
+.top-panel {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.top-panel h1 {
+  margin: 0;
+}
+
+
+
+.workflow-section,
+.completed-section {
+  margin-top: 16px;
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.workflow-section h2,
+.completed-section h2 {
+  margin: 0 0 14px;
+}
+
+.workflow-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.workflow-step {
+  background: #f8faff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.workflow-step p {
+  margin: 0;
+  color: #333;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eef2f7;
+  color: #2f3a4a;
+}
+
+.task-list li:last-child {
+  border-bottom: none;
+}
+
+.task-list li::before {
+  content: "•";
+  color: #28a745;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+  .top-panel,
+  .workflow-section,
+  .completed-section {
+    padding: 18px;
+  }
+
+  .workflow-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
